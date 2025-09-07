@@ -4,15 +4,15 @@
 
 **AI Content Manager** is a revolutionary platform that transforms how businesses manage their social media presence by automatically generating, curating, and distributing engaging c---
 
-## 👥 Meet ---
+## 👥 Meet the GOATED TEAM
 
 ## THIS app was built by a talented team of developers Ai Engineers and innovators for BlackBox Hack 2025:
 
-- **Mehdi Berthé**
-- **Adrian Boamba**
-- **Filipp Trigub**
-- **Abdellahi El Moustapha**
-- **Maryam Cherkaoui**
+- **Mehdi**
+- **Adrian**
+- **Filipp**
+- **Abdellahi**
+- **Maryam**
 
 Built for the modern enterprise, it bridges the gap between technical innovation and marketing excellence.
 
